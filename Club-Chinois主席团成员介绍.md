@@ -90,7 +90,7 @@ CS颜值担当/前 ÉCPkn 颜值担当
 
 <div align="center"><img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Evi_1.png" style="zoom: 100%;"/><img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Evi_2.png" style="zoom: 100%;"/></div>
 <div align="center"><img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Evi_3.jpg" style="zoom: 20%;" /><img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Evi_4.jpg" style="zoom: 15%;"/></div>
-Evi是一个非常内向，非常害羞，不敢主动跟女孩子撘话（在线招募 Wingman，联系方式 : [pinglei.he@student-cs.fr](mailto:pinglei.he@student-cs.fr)）但是社交活动要强行溜进去混一把体验一把的低调腼腆其貌不扬但内心可爱的男孩子。
+Evi是一个非常内向，非常害羞，不敢主动跟女孩子撘话（在线招募 Wingman，联系方式 : pinglei.he@student-cs.fr）但是社交活动要强行溜进去混一把体验一把的低调腼腆其貌不扬但内心可爱的男孩子。 
 
 混迹各大社团：BDI, Bande à Joe, CentraleSupélec Finance Consulting，是一个在校园里碰到社团面熟但是又记不起名字的人时会说« Ça va gros. »的憨憨。对待社团活动他认真负责，会照顾好每一个细节，不落下任何一个成员，为社团的所有人着想(~~据说这段得写认真点~~)。
 

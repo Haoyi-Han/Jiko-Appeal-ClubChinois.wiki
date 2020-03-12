@@ -5,4 +5,5 @@
 
 [Pétition : Safety for CentraleSupélec Students](https://www.mesopinions.com/petition/sante/petition-safety-centralesupelec-students/82290)
 
-# COVID
+# COVID-19 口罩分配信息发布平台
+见[COVID-19 口罩分配信息发布平台](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19-%E5%8F%A3%E7%BD%A9%E5%88%86%E9%85%8D%E4%BF%A1%E6%81%AF%E5%8F%91%E5%B8%83%E5%B9%B3%E5%8F%B0)

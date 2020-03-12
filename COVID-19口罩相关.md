@@ -1,12 +1,20 @@
+# 目录
+- [重要链接](#重要链接)
+- [Club Chinois 非常时期口罩分配章程](#Club-Chinois-非常时期口罩分配章程)
+  - [现状介绍](#现状介绍)
+  - [分配要求](#分配要求)
+  - [补充规定](#补充规定)
+- [COVID-19 口罩分配信息发布平台](#COVID-19-口罩分配信息发布平台)
+
 # 重要链接
 [CentraleSupélec Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform)
 
 [Pétition : Safety for CentraleSupélec Students](https://www.mesopinions.com/petition/sante/petition-safety-centralesupelec-students/82290)
 
 # Club Chinois 非常时期口罩分配章程
-### 一、现状介绍
+### 现状介绍
 Club Chinois于2020年3月10日从中国驻法国大使馆教育处取得普通外科口罩计50个，将在未来可能发生的紧急事态期间，在全法学联的监督下分发给有迫切需要的中国留学生成员。
-### 二、分配要求
+### 分配要求
 - 申请口罩者需有正当或紧迫理由，无极特殊情况不建议代领、多领，禁止冒领骗领。
 - 申请口罩的理由包括：
   - 直接参与处理疫情相关应急安全事件；
@@ -18,7 +26,7 @@ Club Chinois于2020年3月10日从中国驻法国大使馆教育处取得普通�
 - 申请口罩表格内容包括：日期、姓名、护照号码、联系电话、领发原因、数量、核发人签字、领用人签字。
 - 口罩分配接受社团成员和全法学联的监督。分配情况将在网络平台实时公开透明，供社团成员查阅；同时每周也会向全法学联汇报。
 - Club Chinois无义务也无能力对每个申请者的实际情况进行甄别，不对分配产生的结果负责。
-### 三、补充规定
+### 补充规定
 申请表格将稍后以电子版形式在网络投放，请有需要的社团成员及时关注。
 
     本章程于2020年3月11日经主席团讨论，全员通过，即日起开始实行。

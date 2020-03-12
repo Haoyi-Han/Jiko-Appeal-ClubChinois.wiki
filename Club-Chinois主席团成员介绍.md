@@ -1,4 +1,4 @@
-# Club Chinois 新一任主席团成员介绍
+# Club Chinois主席团成员介绍
 
 ## 成员列表
 

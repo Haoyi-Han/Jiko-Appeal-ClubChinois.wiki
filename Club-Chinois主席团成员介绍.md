@@ -1,7 +1,5 @@
 # Club Chinois主席团成员介绍
 
-<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
-
 ## 成员列表
 
 | 职务/主管 |   姓名   |        属性        |
@@ -46,7 +44,9 @@ SoulMate 招募中
 
 一个
 
-<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/heimu.css"/><span class="heimu">![](http://latex.codecogs.com/gif.latex?N%28%5Cmu%2C%5Csigma%5E2%29)</span>
+<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/heimu.css"/><span class="heimu">![](http://chart.googleapis.com/chart?cht=tx&chl=N(\mu,\sigma^2))</span>
+
+![](http://chart.googleapis.com/chart?cht=tx&chl=N(\mu,\sigma^2))
 
 ## **财务部** 潘燕婷
 

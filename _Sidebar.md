@@ -1,1 +1,0 @@
-[123](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19%E5%8F%A3%E7%BD%A9%E7%9B%B8%E5%85%B3)

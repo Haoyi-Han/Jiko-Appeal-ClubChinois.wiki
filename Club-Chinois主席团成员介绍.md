@@ -44,8 +44,6 @@ SoulMate 招募中
 
 一个
 
-<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/heimu.css"/><span class="heimu">![](http://chart.googleapis.com/chart?cht=tx&chl=N(\mu,\sigma^2))</span>
-
 ![](http://chart.googleapis.com/chart?cht=tx&chl=N(\mu,\sigma^2))
 
 ## **财务部** 潘燕婷
@@ -86,13 +84,13 @@ CS颜值担当/前 ÉCPkn 颜值担当
 
 但是组织需要的时候，永远冲在前面
 
-<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/heimu.css"/><span class="heimu">扶老奶奶过马路、街上捡钱交给警察叔叔</span>
+扶老奶奶过马路、街上捡钱交给警察叔叔
 
 ## **外联部** 何平雷
 
 <div align="center"><img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Evi_1.png" style="zoom: 100%;"/><img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Evi_2.png" style="zoom: 100%;"/></div>
 <div align="center"><img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Evi_3.jpg" style="zoom: 20%;" /><img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Evi_4.jpg" style="zoom: 15%;"/></div>
-Evi是一个非常内向，非常害羞，不敢主动跟女孩子撘话<link rel="stylesheet" type="text/css" href="heimu.css"/><span class="heimu" title="为什么你要点这里？嘿嘿嘿">(在线招募 Wingman，联系方式 : [pinglei.he@student-cs.fr](mailto:pinglei.he@student-cs.fr)) </span> 但是社交活动要强行溜进去混一把体验一把的低调腼腆其貌不扬但内心可爱的男孩子。
+Evi是一个非常内向，非常害羞，不敢主动跟女孩子撘话（在线招募 Wingman，联系方式 : [pinglei.he@student-cs.fr](mailto:pinglei.he@student-cs.fr)）但是社交活动要强行溜进去混一把体验一把的低调腼腆其貌不扬但内心可爱的男孩子。
 
 混迹各大社团：BDI, Bande à Joe, CentraleSupélec Finance Consulting，是一个在校园里碰到社团面熟但是又记不起名字的人时会说« Ça va gros. »的憨憨。对待社团活动他认真负责，会照顾好每一个细节，不落下任何一个成员，为社团的所有人着想(~~据说这段得写认真点~~)。
 
@@ -108,11 +106,11 @@ Evi是一个非常内向，非常害羞，不敢主动跟女孩子撘话<link re
 
 <img src="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/Ouyang.jpg" style="zoom: 15%;" />
 
-大家好，我是欧阳，笑得总很傻，名字却很<link rel="stylesheet" type="text/css" href="heimu.css"/><span class="heimu" title="敏感词">吊</span>，所以大家可以叫我<link rel="stylesheet" type="text/css" href="heimu.css"/><span class="heimu" title="其实我也不知道这里要写什么">（ ）</span>。
+大家好，我是欧阳，笑得总很傻，名字却很吊，所以大家可以叫我（ ）。
 
 我的爱好是去家乐福。特长是给自己剪头发。
 
-未来会是大家的<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/heimu.css"/><span class="heimu">中超</span>爸爸，<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/heimu.css"/><span class="heimu">饺子</span>阿姨。做了一点微小的工作，谢谢大家的~~资~~支持。
+未来会是大家的中超爸爸，饺子阿姨。做了一点微小的工作，谢谢大家的~~资~~支持。
 
 ## **其他部** 曾楚洋
 
@@ -120,9 +118,9 @@ Evi是一个非常内向，非常害羞，不敢主动跟女孩子撘话<link re
 
 在下曾楚洋。
 
-混迹于 Centrale 各大最<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/heimu.css"/><span class="heimu" title="敏感词">吊</span>的社团：Club Chinois 。
+混迹于 Centrale 各大最吊的社团：Club Chinois 。
 
-离开武大，来法三年，除了做饭，<link rel="stylesheet" type="text/css" href="https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/%E8%87%AA%E5%B7%B1%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB_files/heimu.css"/><span class="heimu" title="敏感词">P</span>没学会。
+离开武大，来法三年，除了做饭，P没学会。
 
 爱好是吃辣椒。
 

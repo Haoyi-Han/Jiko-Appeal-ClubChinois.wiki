@@ -1,5 +1,7 @@
 # Club Chinois主席团成员介绍
 
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
+
 ## 成员列表
 
 | 职务/主管 |   姓名   |        属性        |

@@ -7,7 +7,7 @@
 以上链接为谷歌网盘分享，[备用源 Github](https://github.com/frankie567/attestation-deplacement-derogatoire/blob/master/Attestation_de_deplacement_derogatoire.pdf)
 
 # [COVID-19法国数据实时更新](https://veille-coronavirus.fr/)
-数据源请参考[OpenCOVID19 France](https://github.com/opencovid19-fr/data)
+数据源请参考 [OpenCOVID19 France](https://github.com/opencovid19-fr/data)
 
 # 杂项情况说明
 此部分将不定期更新于社团成员较有用信息，仅作备忘之用，消息可能有延迟。

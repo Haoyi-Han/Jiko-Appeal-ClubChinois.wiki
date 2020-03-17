@@ -1,4 +1,4 @@
-[首页](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki)
+[**首页**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki)
 
 [**COVID-19戒严相关**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
 

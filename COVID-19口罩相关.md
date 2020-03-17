@@ -7,7 +7,7 @@
 - [COVID-19 口罩分配信息发布平台](#COVID-19-口罩分配信息发布平台)
 
 # 重要链接
-[CentraleSupélec Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform)
+[CentraleSupélec Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform?_blank)
 
 [Pétition : Safety for CentraleSupélec Students](https://www.mesopinions.com/petition/sante/petition-safety-centralesupelec-students/82290)
 

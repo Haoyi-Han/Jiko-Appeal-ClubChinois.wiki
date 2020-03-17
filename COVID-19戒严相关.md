@@ -4,6 +4,7 @@
 - [杂项情况说明](#杂项情况说明)
 
 # [例外出行证明](https://drive.google.com/file/d/1x1V214q2rZShjBLdE1Ep_mci83VT3gPV/view?usp=sharing)
+以上链接为谷歌网盘分享，[备用源 Github](https://github.com/frankie567/attestation-deplacement-derogatoire/blob/master/Attestation_de_deplacement_derogatoire.pdf)
 
 # [COVID-19法国数据实时更新](https://veille-coronavirus.fr/)
 数据源请参考[OpenCOVID19 France](https://github.com/opencovid19-fr/data)

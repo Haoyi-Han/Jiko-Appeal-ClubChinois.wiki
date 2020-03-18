@@ -3,8 +3,12 @@
 - [COVID-19法国数据实时更新](#COVID-19法国数据实时更新)
 - [杂项情况说明](#杂项情况说明)
 
-# [破例出行证明](https://drive.google.com/file/d/1x1V214q2rZShjBLdE1Ep_mci83VT3gPV/view?usp=sharing)
-以上链接为谷歌网盘分享，[备用源 Github](https://github.com/frankie567/attestation-deplacement-derogatoire/blob/master/Attestation_de_deplacement_derogatoire.pdf)
+# 破例出行证明
+[谷歌网盘分享源](https://drive.google.com/file/d/1x1V214q2rZShjBLdE1Ep_mci83VT3gPV/view?usp=sharing)
+
+[备用源1 Github](https://github.com/frankie567/attestation-deplacement-derogatoire/blob/master/Attestation_de_deplacement_derogatoire.pdf)
+
+[备用源2 Github](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/blob/master/COVID19/Attestation_de_deplacement_derogatoire.pdf)
 
 **注：据最新要求，该证明必须以纸面形式出示，以电子版形式出示无效。**
 
@@ -17,3 +21,5 @@
 - Macron总统已宣布欧洲和申根边境关闭30天，申根国家以外的所有国家出入境也全部关闭30天，所有出入航班取消。但经向法方了解，中国公民仍可以由法国离境返回中国，而非申根区居民和无法国长居的人员不能入境法国。
 - 当前，中国国航、东航和南航的往返中法航班仍正常运行。如中国公民在评估长途旅行风险后，仍执意返回中国，请在前往机场时携带《破例出行证明》以及当日乘机证明或机票订单备查。再次提醒回国人员务必提前了解并主动配合航空公司、国内目的地防控措施，提前向国内户籍地、常住地政府主管部门和**中国驻法国大使馆**（电子邮箱：[lingbao@amb-chine.fr](mailto:lingbao@amb-chine.fr)）报备，入境时如实填报《中华人民共和国出入境健康申明卡》。
 - 疫情防控特殊时期，上述政策随时可能调整。请当事人与航空公司保持密切联系，及时确认最新政策和航班情况。更多信息可查询机场、有关航空公司、地方政府网站等。
+- 全法学联监督邮箱：<eid.ucecf@gmail.com>，为更好地为留法学子服务，欢迎大家对全法各级学联（城市学联、校级学联、防疫小组）的工作提出建议，同时欢迎监督学联日常工作中是否存在不作为、不落实的问题。
+![](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/raw/master/COVID19/eid_ucecf_covid.jpg)

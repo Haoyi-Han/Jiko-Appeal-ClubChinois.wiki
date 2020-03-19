@@ -17,6 +17,8 @@
 
 另一个法国疫情信息实时追踪网站：[FacileFrance](http://www.facilefrance.com/)
 
+全球疫情实时更新：[Coronavirus COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+
 # 杂项情况说明
 此部分将不定期更新于社团成员较有用信息，仅作备忘之用，消息可能有延迟。
 - 戒严于3月16日星期一中午12时开始，将持续至少15天，传言约45天。

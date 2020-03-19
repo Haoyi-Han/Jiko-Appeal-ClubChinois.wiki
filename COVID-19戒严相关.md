@@ -15,6 +15,8 @@
 # [COVID-19法国数据实时更新](https://veille-coronavirus.fr/)
 数据源请参考 [OpenCOVID19 France](https://github.com/opencovid19-fr/data)
 
+另一个法国疫情信息实时追踪网站：[FacileFrance](http://www.facilefrance.com/)
+
 # 杂项情况说明
 此部分将不定期更新于社团成员较有用信息，仅作备忘之用，消息可能有延迟。
 - 戒严于3月16日星期一中午12时开始，将持续至少15天，传言约45天。

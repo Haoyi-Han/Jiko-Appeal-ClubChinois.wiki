@@ -29,3 +29,4 @@
 
 ![](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/raw/master/COVID19/eid_ucecf_covid.jpg)
 - **请各位同学留心周围是否有中国留学生确诊，如果有请第一时间上报主席团。**
+- 根据症状检测是否感染COVID-19的问卷：[Maladie Coronavirus](https://maladiecoronavirus.fr/)

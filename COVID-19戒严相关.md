@@ -4,7 +4,11 @@
 - [杂项情况说明](#杂项情况说明)
 
 # 破例出行证明
-[谷歌网盘分享源](https://drive.google.com/file/d/1x1V214q2rZShjBLdE1Ep_mci83VT3gPV/view?usp=sharing)
+**已更新为最新版本。**
+
+[官方网站下载](https://www.gouvernement.fr/info-coronavirus)
+
+[谷歌网盘分享源](https://drive.google.com/file/d/1PgvKcEs-6ZCJpkXsnkHUxTSd4fUUd0Xp/view?usp=sharing)
 
 [备用源1 Github](https://github.com/frankie567/attestation-deplacement-derogatoire/blob/master/Attestation_de_deplacement_derogatoire.pdf)
 

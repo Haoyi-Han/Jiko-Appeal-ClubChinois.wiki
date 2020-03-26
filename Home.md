@@ -5,3 +5,7 @@
 - [在法留学人员回国最新情况统计 2020-03-13](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/在法留学人员回国最新情况统计)
 - [**COVID-19口罩相关 2020-03-12 （2020-03-26 更新口罩平台数据）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19口罩相关)
 - [Club Chinois主席团成员介绍 2020-03-09](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/Club-Chinois主席团成员介绍)
+# 常用链接
+[CentraleSupélec Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform?_blank)
+
+[破例出行证明电子版（最新）](https://www.gouvernement.fr/info-coronavirus)

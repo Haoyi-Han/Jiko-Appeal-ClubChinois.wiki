@@ -3,5 +3,5 @@
 # 目录
 - [**COVID-19戒严相关 2020-03-17（2020-03-25 更新破例出行证明模板）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
 - [在法留学人员回国最新情况统计 2020-03-13](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/在法留学人员回国最新情况统计)
-- [**COVID-19口罩相关 2020-03-12 （口罩平台更新 2020-03-17）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19口罩相关)
+- [**COVID-19口罩相关 2020-03-12 （2020-03-26 更新口罩平台数据）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19口罩相关)
 - [Club Chinois主席团成员介绍 2020-03-09](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/Club-Chinois主席团成员介绍)

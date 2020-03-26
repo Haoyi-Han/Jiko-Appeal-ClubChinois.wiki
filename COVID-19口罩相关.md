@@ -1,15 +1,17 @@
 # 目录
-- [重要链接](#重要链接)
+- [申请链接](#申请链接)
 - [Club Chinois 非常时期口罩分配章程](#Club-Chinois-非常时期口罩分配章程)
   - [现状介绍](#现状介绍)
   - [分配要求](#分配要求)
   - [补充规定](#补充规定)
 - [COVID-19 口罩分配信息发布平台](#COVID-19-口罩分配信息发布平台)
 
-# 重要链接
-[CentraleSupélec Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform?_blank)
+# 申请链接
+[CentraleSupélec Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform?_blank)（本平台为主席直属，联系效率最高，如迫切需要请进入此平台填写）
 
-[Pétition : Safety for CentraleSupélec Students](https://www.mesopinions.com/petition/sante/petition-safety-centralesupelec-students/82290)
+[全法学联口罩申请平台](https://www.wjx.cn/m/66351594.aspx)（注：本平台作为备用使用，除申请口罩外还可向全法学联申请其他紧急帮助）
+
+*[Pétition : Safety for CentraleSupélec Students](https://www.mesopinions.com/petition/sante/petition-safety-centralesupelec-students/82290)*（之前的请愿网址，作为纪念）
 
 # Club Chinois 非常时期口罩分配章程
 ### 现状介绍
@@ -38,6 +40,7 @@ Club Chinois于2020年3月10日从中国驻法国大使馆教育处取得普通�
 | ---------- | ---------- | ------ | ---------------- | ---- | -------- |
 | 11/03/2020 | 11/03/2020 | 张嘉乐 | 购买必需品需出门而无口罩 | 1    | 49       |
 | 16/03/2020 | 17/03/2020 | 王亚楠 | 购买必需品需出门而无口罩 | 2    | 47       |
+| 26/03/2020 |            | 苏岳   | 购买必需品需出门而无口罩 | 2    | 45       |
 
 本平台发布信息接受社团全体成员监督，对发布信息如有异议请联系主席团。
 

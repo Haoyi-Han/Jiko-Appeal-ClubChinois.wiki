@@ -54,3 +54,8 @@
 | INSEEC学联               | 易旋               |
 
 - （2020-03-24）为了提供更为有效的帮助，全法学联拟对同学们的面临的具体情况进行了解，请有实际需求的同学们自愿填写链接中的问卷：[链接](https://www.wjx.cn/m/66351594.aspx)
+
+- （2020-03-27）[【关注疫情】关于为留法学子陆续发放防疫物资的紧急通知](https://mp.weixin.qq.com/s/V6Dm-bCqKTfIQhg2bljnMA)  通知主要内容包括（如嫌原文太长可阅览本版）：
+  - 登录 [法国留学服务网](http://france.lxgz.org.cn) 填写或更新《留学人员注册登记表》，完成注册登记手续；
+  - 如遇困难，可发求助邮件，请公派生发至邮箱 <gps@education-ambchine.org>，自费生发至邮箱：<zfs@education-ambchine.org> ；
+  - 为及时了解在法留学生受 COVID-19 疫情影响的有关具体情况，驻法大使馆教育处设计了调查问卷，[链接](https://www.wjx.cn/jq/67726885.aspx)

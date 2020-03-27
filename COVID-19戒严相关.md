@@ -28,7 +28,9 @@
 - （2020-03-27）[【关注疫情】关于为留法学子陆续发放防疫物资的紧急通知](https://mp.weixin.qq.com/s/V6Dm-bCqKTfIQhg2bljnMA)  通知主要内容包括（如嫌原文太长可阅览本版）：
   - 登录 [法国留学服务网](http://france.lxgz.org.cn) 填写或更新《留学人员注册登记表》，完成注册登记手续（注：请用IE浏览器，手机一般难以登录。若遇无法登录情形，不要太着急，请稍等一段时间以避开登录高峰期）；
   - 如遇困难，可发求助邮件，请公派生发至邮箱 <gps@education-ambchine.org>，自费生发至邮箱：<zfs@education-ambchine.org> ；
-  - 为及时了解在法留学生受 COVID-19 疫情影响的有关具体情况，驻法大使馆教育处设计了调查问卷，[链接](https://www.wjx.cn/jq/67726885.aspx)
+  - 为及时了解在法留学生受 COVID-19 疫情影响的有关具体情况，驻法大使馆教育处设计了调查问卷：[链接](https://www.wjx.cn/jq/67726885.aspx)
+
+  ![](https://raw.githubusercontent.com/Haoyi-Han/Jiko-Appeal-ClubChinois/master/COVID19/lccovid19_ucecf.jpg)
 
 - （2020-03-24）为了提供更为有效的帮助，全法学联拟对同学们的面临的具体情况进行了解，请有实际需求的同学们自愿填写链接中的问卷：[链接](https://www.wjx.cn/m/66351594.aspx)
 
@@ -57,7 +59,7 @@
 
 - （2020-03-18）全法学联监督邮箱：<eid.ucecf@gmail.com>，为更好地为留法学子服务，欢迎大家对全法各级学联（城市学联、校级学联、防疫小组）的工作提出建议，同时欢迎监督学联日常工作中是否存在不作为、不落实的问题。
 
-![](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/raw/master/COVID19/eid_ucecf_covid.jpg)
+  ![](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/raw/master/COVID19/eid_ucecf_covid.jpg)
 
 - （2020-03-17）戒严于3月16日星期一中午12时开始，将持续至少15天，传言约45天。
   - Macron总统已宣布欧洲和申根边境关闭30天，申根国家以外的所有国家出入境也全部关闭30天，所有出入航班取消。但经向法方了解，中国公民仍可以由法国离境返回中国，而非申根区居民和无法国长居的人员不能入境法国。

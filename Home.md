@@ -1,7 +1,7 @@
 # 欢迎来到<ruby>CentraleSupélec<rp>（</rp><rt>中央理工高等电力学院</rt><rp>）</rp></ruby> <ruby>Club Chinois<rp>（</rp><rt>中国留学生俱乐部</rt><rp>）</rp></ruby>公告板！
 在本版，最新的相关消息及通知会由主席团发布，请利益相关者及时关注。
 # 目录
-- [**2020-03-17 COVID-19戒严相关（2020-03-28 更新<ruby>全法学联防疫物资紧急通知<rt>【关注疫情】关于为留法学子陆续发放防疫物资的紧急通知</rt></ruby>的补充说明）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
+- [**2020-03-17 COVID-19戒严相关（2020-04-02 更新COVID-19全球数据源）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
 - [2020-03-13 在法留学人员回国最新情况统计](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/在法留学人员回国最新情况统计)
 - [**2020-03-12 COVID-19口罩相关（2020-03-26 更新口罩平台数据）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19口罩相关)
 - [2020-03-09 Club Chinois主席团成员介绍](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/Club-Chinois主席团成员介绍)

@@ -1,4 +1,4 @@
-# 欢迎来到<ruby>CentraleSupélec<rp>（</rp><rt>中央理工高等电力学院</rt><rp>）</rp></ruby> <ruby>Club Chinois<rp>（</rp><rt>中国留学生俱乐部</rt><rp>）</rp></ruby>公告板！
+# 欢迎来到<ruby>CentraleSupélec<rp>（</rp><rt>中央理工高等电力学院</rt><rp>）</rp></ruby> <ruby>Club Chinois<rp>（</rp><rt>中国留学生联合会</rt><rp>）</rp></ruby>公告板！
 - 在本版，最新的相关消息及通知会由主席团发布，请利益相关者及时关注。
 - 欢迎各位同学收藏并分享公告板地址：<https://tinyurl.com/vgvbgps> ，也期待各位同学为公告板建设提出建议。
 - Facebook 主页：<https://www.facebook.com/ClubChinois/>

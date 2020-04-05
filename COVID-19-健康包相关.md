@@ -5,8 +5,8 @@
 # 发放说明
 当前CentraleSupélec Club Chinois已建立山上发放点，具体信息正在与全法学联交换中，预计将在第二批名单公示后收到并发放健康包。
 
-山上发放点抗疫互助微信群二维码：
-![](Moulon91190Bags.png)
+山上发放点抗疫互助微信群二维码（有效期至2020年4月12日）：
+<img src="https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/raw/master/COVID19/Moulon91190Bags.png" style="zoom:33%;" />
 # 发放要求
 暂无，需等待全法学联进一步指示。
 # 全法学联关于陆续发放“健康包”的通知

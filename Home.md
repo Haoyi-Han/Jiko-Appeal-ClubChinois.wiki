@@ -3,7 +3,8 @@
 - 欢迎各位同学收藏并分享公告板地址：<https://tinyurl.com/vgvbgps> ，也期待各位同学为公告板建设提出建议。
 - Facebook 主页：<https://www.facebook.com/ClubChinois/>
 # 目录
-- [**2020-03-17 COVID-19戒严相关（2020-04-04 更新全法学联关于陆续发放 “健康包” 的通知）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
+- [**2020-04-05 COVID-19健康包相关（页面建设中）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19健康包相关)
+- [**2020-03-17 COVID-19戒严相关（2020-04-05 更新健康包板块转移通知）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
 - [2020-03-13 在法留学人员回国最新情况统计](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/在法留学人员回国最新情况统计)
 - [**2020-03-12 COVID-19口罩相关（2020-03-26 更新口罩平台数据）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19口罩相关)
 - [2020-03-09 Club Chinois主席团成员介绍](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/Club-Chinois主席团成员介绍)

@@ -5,12 +5,9 @@
 - [杂项情况说明](#杂项情况说明)
 
 # 破例出行证明
-**已更新为最新版本。**
-- [官方网站下载](https://www.gouvernement.fr/info-coronavirus)
-- [谷歌网盘分享源](https://drive.google.com/file/d/1PgvKcEs-6ZCJpkXsnkHUxTSd4fUUd0Xp/view?usp=sharing)
-- [备用源1 Github](https://github.com/frankie567/attestation-deplacement-derogatoire/blob/master/Attestation_de_deplacement_derogatoire.pdf) ；[备用源2 Github](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/blob/master/COVID19/Attestation_de_deplacement_derogatoire.pdf)
+2020年4月6日起，破例出行证明已支持电子版出示，[在线生成地址](https://media.interieur.gouv.fr/deplacement-covid-19/)
 
-**注：据最新要求，该证明必须以纸面形式出示，以电子版形式出示无效。**
+原人工填写模板（保持更新）：[官方网站下载](https://www.gouvernement.fr/info-coronavirus)；[谷歌网盘分享源](https://drive.google.com/file/d/1PgvKcEs-6ZCJpkXsnkHUxTSd4fUUd0Xp/view?usp=sharing)；[备用源 Github](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/blob/master/COVID19/Attestation_de_deplacement_derogatoire.pdf)
 
 # COVID-19法国数据实时更新
 - [Veille Coronavirus](https://veille-coronavirus.fr/) 数据源请参考 [OpenCOVID19 France](https://github.com/opencovid19-fr/data)

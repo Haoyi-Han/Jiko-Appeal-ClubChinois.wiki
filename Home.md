@@ -10,6 +10,6 @@
 - [2020-03-09 Club Chinois主席团成员介绍](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/Club-Chinois主席团成员介绍)
 # 常用链接
 - [Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform?_blank)
-- [破例出行证明电子版（最新）](https://www.gouvernement.fr/info-coronavirus)
+- [破例出行证明电子版在线生成](https://media.interieur.gouv.fr/deplacement-covid-19/)
 # 杂项备注
 - （2020-04-03）社团打印机当前由```廖帅```同学保管，有意借用者可与其联系。

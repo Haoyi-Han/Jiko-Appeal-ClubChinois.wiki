@@ -5,7 +5,7 @@
 - Instagram主页：<https://www.instagram.com/club_chinois_centralesupelec/>
 # 目录
 - [**2020-04-05 COVID-19健康包相关（2020-04-07 更新健康包申领信息统计平台）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19健康包相关)
-- [**2020-03-17 COVID-19戒严相关（2020-04-06 更新破例出行证明电子版生成地址）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
+- [**2020-03-17 COVID-19戒严相关（2020-04-07 更新一则使馆通知）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
 - [2020-03-13 在法留学人员回国最新情况统计](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/在法留学人员回国最新情况统计)
 - [**2020-03-12 COVID-19口罩相关（2020-04-07 更新口罩平台数据）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19口罩相关)
 - [2020-03-09 Club Chinois主席团成员介绍](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/Club-Chinois主席团成员介绍)

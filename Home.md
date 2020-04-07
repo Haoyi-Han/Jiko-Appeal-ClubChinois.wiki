@@ -13,4 +13,5 @@
 - [Club Chinois 健康包申领信息统计平台](https://docs.google.com/forms/d/e/1FAIpQLSd-QoCGnR9l3hBzWRonQq_S6jumMoJUMoK_r-BSM1MU5MS8Bg/viewform)
 - [破例出行证明电子版在线生成](https://media.interieur.gouv.fr/deplacement-covid-19/)
 # 杂项备注
+- （2020-04-07）社团Facebook账号当前由```何平雷```同学维护。
 - （2020-04-03）社团打印机当前由```廖帅```同学保管，有意借用者可与其联系。

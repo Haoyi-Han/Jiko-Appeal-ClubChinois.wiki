@@ -13,7 +13,8 @@
 - [Veille Coronavirus](https://veille-coronavirus.fr/) 数据源请参考 [OpenCOVID19 France](https://github.com/opencovid19-fr/data)
 - [Facile France](http://www.facilefrance.com/)
 # COVID-19全球数据实时更新
-- [Coronavirus COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+- [Coronavirus COVID-19 Global Cases by the <ruby>CSSE<rp>(</rp><rt>Center for Systems Science and Engineering</rt><rp>)</rp></ruby> at <ruby>JHU<rp>(</rp><rt>Johns Hopkins University</rt><rp>)</rp></ruby>（PC端）](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+- [Coronavirus COVID-19 Global Cases by the CSSE at JHU（手机端）](https://www.arcgis.com/apps/opsdashboard/index.html#/85320e2ea5424dfaaa75ae62e5c06e61)
 - [Worldometers Coronavirus](https://www.worldometers.info/coronavirus/)
 
 # 杂项情况说明

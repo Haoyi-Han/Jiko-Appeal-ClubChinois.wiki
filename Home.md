@@ -15,3 +15,5 @@
 # 杂项备注
 - （2020-04-07）学联Facebook账号及Instagram账号当前由```何平雷```同学维护。
 - （2020-04-03）学联打印机当前由```廖帅```同学保管，有意借用者可与其联系。
+
+![](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/raw/master/Main/club_chinois_logo.jpg)

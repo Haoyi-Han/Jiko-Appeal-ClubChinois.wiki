@@ -5,13 +5,12 @@
 - Instagram主页：<https://www.instagram.com/club_chinois_centralesupelec/>
 # 目录
 - [**2020-04-05 COVID-19健康包相关（2020-04-07 更新健康包申领信息统计平台）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19健康包相关)
-- [**2020-03-17 COVID-19戒严相关（2020-04-20 更新关于非饮用水污染详情）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
+- [**2020-03-17 COVID-19戒严相关（2020-05-08 更新法国总理5月7日讲话总结）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
 - [2020-03-13 在法留学人员回国最新情况统计](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/在法留学人员回国最新情况统计)
 - [**2020-03-12 COVID-19口罩相关（2020-04-07 更新口罩平台数据）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19口罩相关)
 - [2020-03-09 Club Chinois主席团成员介绍](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/Club-Chinois主席团成员介绍)
 # 常用链接
 - [Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform?_blank)
-- [Club Chinois 健康包申领信息统计平台](https://docs.google.com/forms/d/e/1FAIpQLSd-QoCGnR9l3hBzWRonQq_S6jumMoJUMoK_r-BSM1MU5MS8Bg/viewform)
 - [破例出行证明电子版在线生成](https://media.interieur.gouv.fr/deplacement-covid-19/)
 # 杂项备注
 - （2020-04-07）学联Facebook账号及Instagram账号当前由```何平雷```同学维护。

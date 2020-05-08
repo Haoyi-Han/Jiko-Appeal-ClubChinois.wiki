@@ -4,7 +4,7 @@
 - Facebook 主页：<https://www.facebook.com/ClubChinois/>
 - Instagram主页：<https://www.instagram.com/club_chinois_centralesupelec/>
 # 目录
-- [**2020-04-05 COVID-19健康包相关（2020-04-07 更新健康包申领信息统计平台）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19健康包相关)
+- [**2020-04-05 COVID-19健康包相关（2020-05-08 通知关闭健康包申领信息统计平台）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19健康包相关)
 - [**2020-03-17 COVID-19戒严相关（2020-05-08 更新法国总理5月7日讲话总结）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19戒严相关)
 - [2020-03-13 在法留学人员回国最新情况统计](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/在法留学人员回国最新情况统计)
 - [**2020-03-12 COVID-19口罩相关（2020-04-07 更新口罩平台数据）**](https://github.com/Haoyi-Han/Jiko-Appeal-ClubChinois/wiki/COVID-19口罩相关)

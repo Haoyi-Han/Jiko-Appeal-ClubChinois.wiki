@@ -13,6 +13,7 @@
 - [Club Chinois 口罩申请平台](https://docs.google.com/forms/d/e/1FAIpQLSf1s2KHvulUqr5aZAH17b_cXeXhHe---CrlIzfDINtzXLEpNA/viewform?_blank)
 - [破例出行证明电子版在线生成](https://media.interieur.gouv.fr/deplacement-covid-19/)
 # 杂项备注
+- （2020-05-30）截至5月30日，使馆发放的口罩余39个，现由```刘麒浩```同学保管。
 - （2020-05-24）据JDB结果，学联目前申请到下一学年度可用预算为177.12欧元。
 - （2020-04-07）学联Facebook账号及Instagram账号当前由```何平雷```同学维护。
 - （2020-04-03）学联打印机当前由```廖帅```同学保管，有意借用者可与其联系。
